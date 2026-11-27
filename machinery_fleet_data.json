@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 2,
+  "appName": "مدیریت ناوگان ماشینری",
+  "shifts": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "DAY"
+  ],
+  "shiftLabels": {
+    "A": "شیفت A",
+    "B": "شیفت B",
+    "C": "شیفت C",
+    "D": "شیفت D",
+    "DAY": "روزکار"
+  },
+  "scoringRules": {
+    "shiftCount": 5,
+    "supervisorScoreFormula": "average_of_all_active_members_including_zero",
+    "reportFilter": "manager_approved_only"
+  },
+  "shiftSettings": [
+    {
+      "shiftCode": "A",
+      "dailyReportLimit": 12,
+      "enforceDailyLimit": true
+    },
+    {
+      "shiftCode": "B",
+      "dailyReportLimit": 12,
+      "enforceDailyLimit": true
+    },
+    {
+      "shiftCode": "C",
+      "dailyReportLimit": 10,
+      "enforceDailyLimit": false
+    },
+    {
+      "shiftCode": "D",
+      "dailyReportLimit": 10,
+      "enforceDailyLimit": false
+    },
+    {
+      "shiftCode": "DAY",
+      "dailyReportLimit": 15,
+      "enforceDailyLimit": true
+    }
+  ],
+  "personnel": [
+    {
+      "id": "p_sup_a",
+      "legacyId": "sup_a",
+      "fullName": "مهندس علی رضایی",
+      "personnelCode": "1001",
+      "role": "SUPERVISOR",
+      "shiftCode": "A",
+      "active": true,
+      "phone": "09120000001"
+    },
+    {
+      "id": "p_op_a1",
+      "legacyId": "op_a1",
+      "fullName": "رضا محمدی",
+      "personnelCode": "1002",
+      "role": "OPERATOR",
+      "shiftCode": "A",
+      "active": true,
+      "phone": "09120000002"
+    },
+    {
+      "id": "p_sup_b",
+      "legacyId": "sup_b",
+      "fullName": "مهندس حسین حیدری",
+      "personnelCode": "2001",
+      "role": "SUPERVISOR",
+      "shiftCode": "B",
+      "active": true,
+      "phone": "09120000003"
+    },
+    {
+      "id": "p_op_b1",
+      "legacyId": "op_b1",
+      "fullName": "مهدی قاسمی",
+      "personnelCode": "2002",
+      "role": "DRIVER",
+      "shiftCode": "B",
+      "active": true,
+      "phone": "09120000004"
+    },
+    {
+      "id": "p_sup_c",
+      "legacyId": "sup_c",
+      "fullName": "مهندس سعید کریمی",
+      "personnelCode": "3001",
+      "role": "SUPERVISOR",
+      "shiftCode": "C",
+      "active": true,
+      "phone": "09120000005"
+    },
+    {
+      "id": "p_sup_d",
+      "legacyId": "sup_d",
+      "fullName": "مهندس امیرحسین موسوی",
+      "personnelCode": "4001",
+      "role": "SUPERVISOR",
+      "shiftCode": "D",
+      "active": true,
+      "phone": "09120000006"
+    },
+    {
+      "id": "p_sup_day",
+      "legacyId": "sup_day",
+      "fullName": "مهندس محمد حسینی",
+      "personnelCode": "5001",
+      "role": "SUPERVISOR",
+      "shiftCode": "DAY",
+      "active": true,
+      "phone": "09120000007"
+    },
+    {
+      "id": "p_tech_day1",
+      "legacyId": "tech_day1",
+      "fullName": "جواد اکبری",
+      "personnelCode": "5002",
+      "role": "TECHNICIAN",
+      "shiftCode": "DAY",
+      "active": true,
+      "phone": "09120000008"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq_ld_966",
+      "legacyId": "ld_966",
+      "code": "LD-966",
+      "name": "لودر کاترپیلار ۹۶۶",
+      "category": "لودر",
+      "modelName": "CAT 966H",
+      "shiftCode": "A",
+      "status": "OPERATIONAL",
+      "location": "سایت شماره ۱",
+      "sparePartsCount": 6,
+      "minSparePartsCount": 2,
+      "notes": "سرویس دوره‌ای انجام شده است"
+    },
+    {
+      "id": "eq_ex_320",
+      "legacyId": "ex_320",
+      "code": "EX-320",
+      "name": "بیل مکانیکی کوماتسو ۳۲۰",
+      "category": "بیل مکانیکی",
+      "modelName": "Komatsu PC320",
+      "shiftCode": "B",
+      "status": "MAINTENANCE",
+      "location": "کارگاه مرکزی",
+      "sparePartsCount": 1,
+      "minSparePartsCount": 3,
+      "notes": "نیاز به تعویض شیلنگ هیدرولیک"
+    },
+    {
+      "id": "eq_dt_400",
+      "legacyId": "dt_400",
+      "code": "DT-400",
+      "name": "دامپ‌تراک معدن ۴۰۰",
+      "category": "دامپ‌تراک",
+      "modelName": "HD465",
+      "shiftCode": "C",
+      "status": "OPERATIONAL",
+      "location": "مسیر بارگیری شرقی",
+      "sparePartsCount": 4,
+      "minSparePartsCount": 2,
+      "notes": ""
+    },
+    {
+      "id": "eq_gr_140",
+      "legacyId": "gr_140",
+      "code": "GR-140",
+      "name": "گریدر ۱۴۰",
+      "category": "گریدر",
+      "modelName": "CAT 140M",
+      "shiftCode": "D",
+      "status": "STANDBY",
+      "location": "پارکینگ ناوگان",
+      "sparePartsCount": 3,
+      "minSparePartsCount": 2,
+      "notes": "آماده‌باش برای تسطیح جاده"
+    },
+    {
+      "id": "eq_fl_50",
+      "legacyId": "fl_50",
+      "code": "FL-050",
+      "name": "لیفتراک ۵ تن انبار",
+      "category": "لیفتراک",
+      "modelName": "Toyota 5FD",
+      "shiftCode": "DAY",
+      "status": "OPERATIONAL",
+      "location": "انبار قطعات",
+      "sparePartsCount": 5,
+      "minSparePartsCount": 2,
+      "notes": "فعال در نوبت روزکار"
+    }
+  ],
+  "fleetMachines": [
+    {
+      "id": "fm_1",
+      "machineCode": "LD-966",
+      "machineName": "لودر کاترپیلار ۹۶۶",
+      "machineType": "LOADER",
+      "status": "ACTIVE",
+      "isActive": true,
+      "shiftCode": "A",
+      "location": "سایت شماره ۱",
+      "sparePartsCount": 6,
+      "minSparePartsCount": 2
+    },
+    {
+      "id": "fm_2",
+      "machineCode": "EX-320",
+      "machineName": "بیل مکانیکی کوماتسو ۳۲۰",
+      "machineType": "EXCAVATOR",
+      "status": "INACTIVE",
+      "isActive": false,
+      "shiftCode": "B",
+      "location": "کارگاه مرکزی",
+      "sparePartsCount": 1,
+      "minSparePartsCount": 3
+    },
+    {
+      "id": "fm_3",
+      "machineCode": "DT-400",
+      "machineName": "دامپ‌تراک معدن ۴۰۰",
+      "machineType": "DUMP_TRUCK",
+      "status": "ACTIVE",
+      "isActive": true,
+      "shiftCode": "C",
+      "location": "مسیر بارگیری شرقی",
+      "sparePartsCount": 4,
+      "minSparePartsCount": 2
+    },
+    {
+      "id": "fm_4",
+      "machineCode": "GR-140",
+      "machineName": "گریدر ۱۴۰",
+      "machineType": "GRADER",
+      "status": "ACTIVE",
+      "isActive": true,
+      "shiftCode": "D",
+      "location": "پارکینگ ناوگان",
+      "sparePartsCount": 3,
+      "minSparePartsCount": 2
+    },
+    {
+      "id": "fm_5",
+      "machineCode": "FL-050",
+      "machineName": "لیفتراک ۵ تن انبار",
+      "machineType": "FORKLIFT",
+      "status": "ACTIVE",
+      "isActive": true,
+      "shiftCode": "DAY",
+      "location": "انبار قطعات",
+      "sparePartsCount": 5,
+      "minSparePartsCount": 2
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_1",
+      "legacyId": "r_1",
+      "title": "بازرسی و بارگیری لودر ۹۶۶",
+      "description": "عملکرد کامل دستگاه بدون خطای فنی",
+      "shiftCode": "A",
+      "personnelId": "p_op_a1",
+      "personnelName": "رضا محمدی",
+      "equipmentId": "eq_ld_966",
+      "equipmentCode": "LD-966",
+      "score": 95.0,
+      "approvalStatus": "APPROVED",
+      "approvedBy": "مدیر ناوگان",
+      "rejectionReason": "",
+      "reportDate": "2026/11/27"
+    },
+    {
+      "id": "rep_2",
+      "legacyId": "r_2",
+      "title": "سرویس روزانه لیفتراک انبار",
+      "description": "بازبینی باتری، روغن و سیستم بالابر",
+      "shiftCode": "DAY",
+      "personnelId": "p_tech_day1",
+      "personnelName": "جواد اکبری",
+      "equipmentId": "eq_fl_50",
+      "equipmentCode": "FL-050",
+      "score": 90.0,
+      "approvalStatus": "APPROVED",
+      "approvedBy": "مدیر ناوگان",
+      "rejectionReason": "",
+      "reportDate": "2026/11/27"
+    },
+    {
+      "id": "rep_3",
+      "legacyId": "r_3",
+      "title": "گزارش تعمیرات بیل ۳۲۰",
+      "description": "در انتظار تأیید نهایی پس از تست فشار هیدرولیک",
+      "shiftCode": "B",
+      "personnelId": "p_op_b1",
+      "personnelName": "مهدی قاسمی",
+      "equipmentId": "eq_ex_320",
+      "equipmentCode": "EX-320",
+      "score": 70.0,
+      "approvalStatus": "PENDING",
+      "approvedBy": "",
+      "rejectionReason": "",
+      "reportDate": "2026/11/27"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "obs_1",
+      "legacyId": "o_1",
+      "title": "نشتی شیلنگ فشار قوی بیل ۳۲۰",
+      "description": "نیاز به جایگزینی شیلنگ از انبار قطعات",
+      "shiftCode": "B",
+      "equipmentId": "eq_ex_320",
+      "equipmentCode": "EX-320",
+      "severity": "HIGH",
+      "status": "OPEN",
+      "reportedBy": "مهندس حسین حیدری"
+    }
+  ]
+}
